@@ -39,7 +39,7 @@ By signing up to receive our newsletter, you agree to our
 
 Search
 
-![](https://www.retaildive.com/static/img/menu_icons/close.svg?313321260226)![](https://www.retaildive.com/static/img/menu_icons/ai_search.svg?310516080626)
+![](https://www.retaildive.com/static/img/menu_icons/close.svg?511915290926)![](https://www.retaildive.com/static/img/menu_icons/ai_search.svg?511915290926)
 
 ## People also ask
 
@@ -63,25 +63,25 @@ Published Aug. 30, 2024
 
 [Daphne Howland](https://www.retaildive.com/editors/daphne/) Lead Reporter
 
-- ![](https://www.retaildive.com/static/img/social_icons/share-icon.svg?313321260226)Share
+- ![](https://www.retaildive.com/static/img/social_icons/share-icon.svg?511915290926)Share
 
 
-  - ![](https://www.retaildive.com/static/img/social_icons/share_dropdown/share-link-box.svg?313321260226)Copy link
-  - [![](https://www.retaildive.com/static/img/social_icons/share_dropdown/email.svg?313321260226)Email](mailto:?Subject=Gap%20Inc.%20CEO%3A%20%E2%80%98We%E2%80%99re%20running%20a%20fundamentally%20stronger%20business%E2%80%99&Body=https%3A//www.retaildive.com/news/gap-inc-second-quarter-turnaround-momentum-troye-sivan-loose-fit-denim/725653/)
-  - [![](https://www.retaildive.com/static/img/social_icons/share_dropdown/linkedin.svg?313321260226)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A//www.retaildive.com/news/gap-inc-second-quarter-turnaround-momentum-troye-sivan-loose-fit-denim/725653/&title=Gap%20Inc.%20CEO%3A%20%E2%80%98We%E2%80%99re%20running%20a%20fundamentally%20stronger%20business%E2%80%99)
-  - [![](https://www.retaildive.com/static/img/social_icons/share_dropdown/x.svg?313321260226)X/Twitter](https://twitter.com/intent/tweet?text=Gap%20Inc.%20CEO%3A%20%E2%80%98We%E2%80%99re%20running%20a%20fundamentally%20stronger%20business%E2%80%99%20https%3A//www.retaildive.com/news/gap-inc-second-quarter-turnaround-momentum-troye-sivan-loose-fit-denim/725653/%20via%20@RetailDive)
-  - [![](https://www.retaildive.com/static/img/social_icons/share_dropdown/facebook.svg?313321260226)Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//www.retaildive.com/news/gap-inc-second-quarter-turnaround-momentum-troye-sivan-loose-fit-denim/725653/)
-  - ![](https://www.retaildive.com/static/img/social_icons/share_dropdown/print.svg?313321260226)Print
+  - ![](https://www.retaildive.com/static/img/social_icons/share_dropdown/share-link-box.svg?511915290926)Copy link
+  - [![](https://www.retaildive.com/static/img/social_icons/share_dropdown/email.svg?511915290926)Email](mailto:?Subject=Gap%20Inc.%20CEO%3A%20%E2%80%98We%E2%80%99re%20running%20a%20fundamentally%20stronger%20business%E2%80%99&Body=https%3A//www.retaildive.com/news/gap-inc-second-quarter-turnaround-momentum-troye-sivan-loose-fit-denim/725653/)
+  - [![](https://www.retaildive.com/static/img/social_icons/share_dropdown/linkedin.svg?511915290926)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A//www.retaildive.com/news/gap-inc-second-quarter-turnaround-momentum-troye-sivan-loose-fit-denim/725653/&title=Gap%20Inc.%20CEO%3A%20%E2%80%98We%E2%80%99re%20running%20a%20fundamentally%20stronger%20business%E2%80%99)
+  - [![](https://www.retaildive.com/static/img/social_icons/share_dropdown/x.svg?511915290926)X/Twitter](https://twitter.com/intent/tweet?text=Gap%20Inc.%20CEO%3A%20%E2%80%98We%E2%80%99re%20running%20a%20fundamentally%20stronger%20business%E2%80%99%20https%3A//www.retaildive.com/news/gap-inc-second-quarter-turnaround-momentum-troye-sivan-loose-fit-denim/725653/%20via%20@RetailDive)
+  - [![](https://www.retaildive.com/static/img/social_icons/share_dropdown/facebook.svg?511915290926)Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//www.retaildive.com/news/gap-inc-second-quarter-turnaround-momentum-troye-sivan-loose-fit-denim/725653/)
+  - ![](https://www.retaildive.com/static/img/social_icons/share_dropdown/print.svg?511915290926)Print
 
-- [![](https://www.retaildive.com/static/img/social_icons/article_page/license-icon.svg?313321260226)License](https://www.retaildive.com/selfservice/article-licensing/submit/?newspostUrl=https://www.retaildive.com/news/gap-inc-second-quarter-turnaround-momentum-troye-sivan-loose-fit-denim/725653/)
-- [![](https://www.retaildive.com/static/img/social_icons/article_page/bookmark-add.svg?313321260226)Add us on Google](https://www.google.com/preferences/source?q=https://www.retaildive.com)
+- [![](https://www.retaildive.com/static/img/social_icons/article_page/license-icon.svg?511915290926)License](https://www.retaildive.com/selfservice/article-licensing/submit/?newspostUrl=https://www.retaildive.com/news/gap-inc-second-quarter-turnaround-momentum-troye-sivan-loose-fit-denim/725653/)
+- [![](https://www.retaildive.com/static/img/social_icons/article_page/bookmark-add.svg?511915290926)Add us on Google](https://www.google.com/preferences/source?q=https://www.retaildive.com)
 
 ![Singer Troye Sivan, wearing a white tee and loose-cut jeans, stands in front of beige background in an ad for Gap](https://imgproxy.divecdn.com/Lp_infGDIzkBTiMovBTxNCaiNZeUcSKkmoJL2Vj60Bw/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HQVBfRkEyNF8yXzEuanBn.webp)
 
 Gap turned to singer-dancer Troye Sivan for a campaign advertising its new loose-fit denim collection.
 Permission granted by Gap
 
-![](https://www.retaildive.com/static/img/play.svg?313321260226)
+![](https://www.retaildive.com/static/img/play.svg?511915290926)
 Listen to the article
 
 
@@ -143,17 +143,17 @@ Aug. 29, 2024
 •
 Aug. 23, 2024
 
-- [![](https://www.retaildive.com/static/img/social_icons/article_page/bookmark-add.svg?313321260226)Add us on Google](https://www.google.com/preferences/source?q=https://www.retaildive.com)
-- ![](https://www.retaildive.com/static/img/social_icons/share-icon.svg?313321260226)Share
+- [![](https://www.retaildive.com/static/img/social_icons/article_page/bookmark-add.svg?511915290926)Add us on Google](https://www.google.com/preferences/source?q=https://www.retaildive.com)
+- ![](https://www.retaildive.com/static/img/social_icons/share-icon.svg?511915290926)Share
 
 
-  - ![](https://www.retaildive.com/static/img/social_icons/share_dropdown/share-link-box.svg?313321260226)Copy link
-  - [![](https://www.retaildive.com/static/img/social_icons/share_dropdown/email.svg?313321260226)Email](mailto:?Subject=Gap%20Inc.%20CEO%3A%20%E2%80%98We%E2%80%99re%20running%20a%20fundamentally%20stronger%20business%E2%80%99&Body=https%3A//www.retaildive.com/news/gap-inc-second-quarter-turnaround-momentum-troye-sivan-loose-fit-denim/725653/)
-  - [![](https://www.retaildive.com/static/img/social_icons/share_dropdown/linkedin.svg?313321260226)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A//www.retaildive.com/news/gap-inc-second-quarter-turnaround-momentum-troye-sivan-loose-fit-denim/725653/&title=Gap%20Inc.%20CEO%3A%20%E2%80%98We%E2%80%99re%20running%20a%20fundamentally%20stronger%20business%E2%80%99)
-  - [![](https://www.retaildive.com/static/img/social_icons/share_dropdown/x.svg?313321260226)X/Twitter](https://twitter.com/intent/tweet?text=Gap%20Inc.%20CEO%3A%20%E2%80%98We%E2%80%99re%20running%20a%20fundamentally%20stronger%20business%E2%80%99%20https%3A//www.retaildive.com/news/gap-inc-second-quarter-turnaround-momentum-troye-sivan-loose-fit-denim/725653/%20via%20@RetailDive)
-  - [![](https://www.retaildive.com/static/img/social_icons/share_dropdown/facebook.svg?313321260226)Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//www.retaildive.com/news/gap-inc-second-quarter-turnaround-momentum-troye-sivan-loose-fit-denim/725653/)
-  - ![](https://www.retaildive.com/static/img/social_icons/share_dropdown/print.svg?313321260226)Print
-  - [![](https://www.retaildive.com/static/img/social_icons/article_page/cart.svg?313321260226)License](https://www.retaildive.com/selfservice/article-licensing/submit/?newspostUrl=https://www.retaildive.com/news/gap-inc-second-quarter-turnaround-momentum-troye-sivan-loose-fit-denim/725653/)
+  - ![](https://www.retaildive.com/static/img/social_icons/share_dropdown/share-link-box.svg?511915290926)Copy link
+  - [![](https://www.retaildive.com/static/img/social_icons/share_dropdown/email.svg?511915290926)Email](mailto:?Subject=Gap%20Inc.%20CEO%3A%20%E2%80%98We%E2%80%99re%20running%20a%20fundamentally%20stronger%20business%E2%80%99&Body=https%3A//www.retaildive.com/news/gap-inc-second-quarter-turnaround-momentum-troye-sivan-loose-fit-denim/725653/)
+  - [![](https://www.retaildive.com/static/img/social_icons/share_dropdown/linkedin.svg?511915290926)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A//www.retaildive.com/news/gap-inc-second-quarter-turnaround-momentum-troye-sivan-loose-fit-denim/725653/&title=Gap%20Inc.%20CEO%3A%20%E2%80%98We%E2%80%99re%20running%20a%20fundamentally%20stronger%20business%E2%80%99)
+  - [![](https://www.retaildive.com/static/img/social_icons/share_dropdown/x.svg?511915290926)X/Twitter](https://twitter.com/intent/tweet?text=Gap%20Inc.%20CEO%3A%20%E2%80%98We%E2%80%99re%20running%20a%20fundamentally%20stronger%20business%E2%80%99%20https%3A//www.retaildive.com/news/gap-inc-second-quarter-turnaround-momentum-troye-sivan-loose-fit-denim/725653/%20via%20@RetailDive)
+  - [![](https://www.retaildive.com/static/img/social_icons/share_dropdown/facebook.svg?511915290926)Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//www.retaildive.com/news/gap-inc-second-quarter-turnaround-momentum-troye-sivan-loose-fit-denim/725653/)
+  - ![](https://www.retaildive.com/static/img/social_icons/share_dropdown/print.svg?511915290926)Print
+  - [![](https://www.retaildive.com/static/img/social_icons/article_page/cart.svg?511915290926)License](https://www.retaildive.com/selfservice/article-licensing/submit/?newspostUrl=https://www.retaildive.com/news/gap-inc-second-quarter-turnaround-momentum-troye-sivan-loose-fit-denim/725653/)
 
 Filed Under:[Financial News](https://www.retaildive.com/topic/financial-news/)
 
@@ -180,53 +180,28 @@ Sign upA valid email address is required.Please select at least one newsletter.
 
 ### Editors’ picks
 
-- [![People walking past a clothing store. A tree in front of the main entrance.](https://imgproxy.divecdn.com/goNyZqhbah8wUFassbsYI1UCbZuWp4KSDF2vkn_cxNs/g:nowe:0:379/c:1010:570/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9JTUdfMjY5OC5qcGVn.webp)](https://www.retaildive.com/news/distressed-retailers-vulnerable-could-file-bankruptcy-2026/810234/)![Image attribution tooltip](https://www.retaildive.com/static/images/info-icon.png?234917240220)
+- [![A rack of clothes to the left is partially hidden by a screen. Two other racks of clothes, reflected in the shiny floor, stand in front a huge window.](https://imgproxy.divecdn.com/l8vrXZJuukHp--tni0xR1IYDrWCV2Gp6lDk5NGcBj1I/g:nowe:0:286/c:2042:1154/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9EU0NGNzA5Ny5qcGc=.webp)](https://www.retaildive.com/news/retail-impact-weight-loss-boom-glp-1/817230/)![Image attribution tooltip](https://www.retaildive.com/static/images/info-icon.png?511915290926)
 
 Daphne Howland/Retail Dive
 
-![Image attribution tooltip](https://www.retaildive.com/static/images/info-icon.png?234917240220)
-
-
-
-### [As 2026 kicks off, these retailers are vulnerable to bankruptcy](https://www.retaildive.com/news/distressed-retailers-vulnerable-could-file-bankruptcy-2026/810234/)
-
-
-
-As the industry enters another year marked by tariffs and falling consumer sentiment, retailers including J. Crew and Guitar Center face risks.
+![Image attribution tooltip](https://www.retaildive.com/static/images/info-icon.png?511915290926)
 
 
 
 
 
-
-
-By Cara Salpini •
+Deep Dive
 
 
 
 
 
 
-
-Feb. 17, 2026
-
-- [![](https://imgproxy.divecdn.com/sR3iLUYR7qWoU2S6xFS10blVO018MCapuHg9lONw81g/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9kZWFscy1oZWFkZXIucG5n.webp)](https://www.retaildive.com/news/running-list-major-retail-deals-acquisitions-ipos-2026/824389/)![Image attribution tooltip](https://www.retaildive.com/static/images/info-icon.png?234917240220)
-
-Adeline Kon/Retail Dive
-
-![Image attribution tooltip](https://www.retaildive.com/static/images/info-icon.png?234917240220)
+### [Are retailers ready for what the weight-loss boom requires?](https://www.retaildive.com/news/retail-impact-weight-loss-boom-glp-1/817230/)
 
 
 
-Tracker
-
-
-
-### [The running list of retail deals in 2026](https://www.retaildive.com/news/running-list-major-retail-deals-acquisitions-ipos-2026/824389/)
-
-
-
-In the first half of the year, Etsy sold Depop, Reformation filed for an IPO and Bed Bath & Beyond made a slew of acquisitions.
+The era of GLP-1 and similar drugs goes beyond consumers refreshing their closets, and merchants are going to need a new mindset.
 
 
 
@@ -234,7 +209,7 @@ In the first half of the year, Etsy sold Depop, Reformation filed for an IPO an
 
 
 
-By Retail Dive Staff •
+By Daphne Howland •
 
 
 
@@ -242,7 +217,42 @@ By Retail Dive Staff •
 
 
 
-July 8, 2026
+April 15, 2026
+
+- [![A Saks store in Chicago.](https://imgproxy.divecdn.com/m_tdbaei6Da6uxMz3hxmC37pqvzCoFPwTyIUHVTzZQ0/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TYWtzX3N0b3JlZnJvbnQuanBn.webp)](https://www.retaildive.com/news/saks-global-exits-chapter-11-as-exemplar-luxury-group-here-are-5-other-t/822555/)![Image attribution tooltip](https://www.retaildive.com/static/images/info-icon.png?511915290926)
+
+Kaarin Moore/Retail Dive
+
+![Image attribution tooltip](https://www.retaildive.com/static/images/info-icon.png?511915290926)
+
+
+
+### [Saks Global exits Chapter 11 as ‘Exemplar Luxury Group.’ Here are 5 other things it dumped along the way](https://www.retaildive.com/news/saks-global-exits-chapter-11-as-exemplar-luxury-group-here-are-5-other-t/822555/)
+
+
+
+The luxury retailer is starting over with a new name and fewer burdens, including less debt and a smaller footprint.
+
+
+
+
+
+
+
+By Daphne Howland •
+
+
+
+
+
+
+
+
+
+
+
+Updated July 2, 2026
+
 
 
 ### Retail Dive news delivered to your inbox
@@ -272,87 +282,62 @@ Sign upA valid email address is required.Please select at least one newsletter.
 
 \| [Post a press release](https://www.retaildive.com/press-release/get-started/)
 
-[Purple Drop Wins a 2026 Shelfie Award as America Falls for Peru’s Chicha Morada\\
+[Sogolytics In-Store Retail Study: Gen Z Leaves Stores Most Unsatisfied, Limited Product Availa…\\
 \\
 \\
-From Purple Drop\\
+From Sogolytics\\
 \\
-August 26, 2026\\
+September 23, 2026\\
 \\
-![Purple Drop logo](https://res.cloudinary.com/dmgi9movl/image/upload/c_fit/v1787757863/press_release/assets/company_logos/Purple_Drop_logo_250_x_250_px_asleo5.png)](https://www.retaildive.com/press-release/20260826-purple-drop-wins-a-2026-shelfie-award-as-america-falls-for-perus-chicha-mo-1/) [Bridge Launches $500M Direct Lending Fund to Finance Suppliers of America’s Largest Retailers\\
-\\
-\\
-From Bridge\\
-\\
-August 26, 2026\\
-\\
-![Bridge logo](https://res.cloudinary.com/dmgi9movl/image/upload/c_fit/v1787746893/press_release/assets/company_logos/Dark_Icon_shjjks.png)](https://www.retaildive.com/press-release/20260826-bridge-launches-500m-direct-lending-fund-to-finance-suppliers-of-americas/) [Seel Launches 1-click Resale, an Industry First, for Shoppers to Get Value out of Purchases th…\\
+![Sogolytics logo](https://res.cloudinary.com/dmgi9movl/image/upload/c_fit/v1790172680/press_release/assets/company_logos/SogoLogo_press_release_eqouaj.png)](https://www.retaildive.com/press-release/20260923-sogolytics-in-store-retail-study-gen-z-leaves-stores-most-unsatisfied-lim-1/) [Home and garden brands lose track of 73% of word-of-mouth sales\\
 \\
 \\
-From Seel\\
+From Zigpoll\\
 \\
-August 19, 2026\\
+September 22, 2026\\
 \\
-![Seel logo](https://res.cloudinary.com/dmgi9movl/image/upload/c_fit/v1787165670/press_release/assets/company_logos/Seel_Logo_n1iqoo.jpg)](https://www.retaildive.com/press-release/20260819-seel-launches-1-click-resale-an-industry-first-for-shoppers-to-get-value-1/) [ZonPrep Ranks No. 225 on Inc. 5000, Launches Dedicated FBA Consolidation Center\\
+![Zigpoll logo](https://res.cloudinary.com/dmgi9movl/image/upload/c_fit/v1790093743/press_release/assets/company_logos/logo-250x250_z7vesu.png)](https://www.retaildive.com/press-release/20260922-home-and-garden-brands-lose-track-of-73-of-word-of-mouth-sales/) [Sagepoint Logistics Doubles Its Fleet with 60 RNG-Powered Trucks to Meet Growing Demand\\
 \\
 \\
-From ZonPrep\\
+From Sagepoint Logistics\\
 \\
-August 11, 2026\\
+September 22, 2026\\
 \\
-![ZonPrep logo](https://res.cloudinary.com/dmgi9movl/image/upload/c_fit/v1786454465/press_release/assets/company_logos/zonprep-logo-square-transparent_fn2p25.png)](https://www.retaildive.com/press-release/20260811-zonprep-ranks-no-225-on-inc-5000-launches-dedicated-fba-consolidation-ce/)
+![Sagepoint Logistics logo](https://res.cloudinary.com/dmgi9movl/image/upload/c_fit/v1790090166/press_release/assets/company_logos/Sagepoint_Logistics_OnLight_eqxv0r.png)](https://www.retaildive.com/press-release/20260922-sagepoint-logistics-doubles-its-fleet-with-60-rng-powered-trucks-to-meet-gr/) [THE SPICE LAB LAUNCHES NEW AIR FRYER SEASONING LINE DESIGNED FOR THE WAY CONSUMERS COOK TODAY\\
+\\
+\\
+From The Spice Lab\\
+\\
+September 18, 2026\\
+\\
+![The Spice Lab logo](https://res.cloudinary.com/dmgi9movl/image/upload/c_fit/v1789740070/press_release/assets/company_logos/TSL_Logo_Black_g7rm37.png)](https://www.retaildive.com/press-release/20260918-the-spice-lab-launches-new-air-fryer-seasoning-line-designed-for-the-way-co/)
 
 
 Editors’ picks
 
 
-- [![People walking past a clothing store. A tree in front of the main entrance.](https://imgproxy.divecdn.com/goNyZqhbah8wUFassbsYI1UCbZuWp4KSDF2vkn_cxNs/g:nowe:0:379/c:1010:570/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9JTUdfMjY5OC5qcGVn.webp)](https://www.retaildive.com/news/distressed-retailers-vulnerable-could-file-bankruptcy-2026/810234/)![Image attribution tooltip](https://www.retaildive.com/static/images/info-icon.png?234917240220)
+- [![A rack of clothes to the left is partially hidden by a screen. Two other racks of clothes, reflected in the shiny floor, stand in front a huge window.](https://imgproxy.divecdn.com/l8vrXZJuukHp--tni0xR1IYDrWCV2Gp6lDk5NGcBj1I/g:nowe:0:286/c:2042:1154/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9EU0NGNzA5Ny5qcGc=.webp)](https://www.retaildive.com/news/retail-impact-weight-loss-boom-glp-1/817230/)![Image attribution tooltip](https://www.retaildive.com/static/images/info-icon.png?511915290926)
 
 Daphne Howland/Retail Dive
 
-![Image attribution tooltip](https://www.retaildive.com/static/images/info-icon.png?234917240220)
-
-
-
-### [As 2026 kicks off, these retailers are vulnerable to bankruptcy](https://www.retaildive.com/news/distressed-retailers-vulnerable-could-file-bankruptcy-2026/810234/)
-
-
-
-As the industry enters another year marked by tariffs and falling consumer sentiment, retailers including J. Crew and Guitar Center face risks.
+![Image attribution tooltip](https://www.retaildive.com/static/images/info-icon.png?511915290926)
 
 
 
 
 
-
-
-By Cara Salpini •
+Deep Dive
 
 
 
 
 
 
-
-Feb. 17, 2026
-
-- [![](https://imgproxy.divecdn.com/sR3iLUYR7qWoU2S6xFS10blVO018MCapuHg9lONw81g/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9kZWFscy1oZWFkZXIucG5n.webp)](https://www.retaildive.com/news/running-list-major-retail-deals-acquisitions-ipos-2026/824389/)![Image attribution tooltip](https://www.retaildive.com/static/images/info-icon.png?234917240220)
-
-Adeline Kon/Retail Dive
-
-![Image attribution tooltip](https://www.retaildive.com/static/images/info-icon.png?234917240220)
+### [Are retailers ready for what the weight-loss boom requires?](https://www.retaildive.com/news/retail-impact-weight-loss-boom-glp-1/817230/)
 
 
 
-Tracker
-
-
-
-### [The running list of retail deals in 2026](https://www.retaildive.com/news/running-list-major-retail-deals-acquisitions-ipos-2026/824389/)
-
-
-
-In the first half of the year, Etsy sold Depop, Reformation filed for an IPO and Bed Bath & Beyond made a slew of acquisitions.
+The era of GLP-1 and similar drugs goes beyond consumers refreshing their closets, and merchants are going to need a new mindset.
 
 
 
@@ -360,7 +345,7 @@ In the first half of the year, Etsy sold Depop, Reformation filed for an IPO an
 
 
 
-By Retail Dive Staff •
+By Daphne Howland •
 
 
 
@@ -368,37 +353,54 @@ By Retail Dive Staff •
 
 
 
-July 8, 2026
+April 15, 2026
+
+- [![A Saks store in Chicago.](https://imgproxy.divecdn.com/m_tdbaei6Da6uxMz3hxmC37pqvzCoFPwTyIUHVTzZQ0/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TYWtzX3N0b3JlZnJvbnQuanBn.webp)](https://www.retaildive.com/news/saks-global-exits-chapter-11-as-exemplar-luxury-group-here-are-5-other-t/822555/)![Image attribution tooltip](https://www.retaildive.com/static/images/info-icon.png?511915290926)
+
+Kaarin Moore/Retail Dive
+
+![Image attribution tooltip](https://www.retaildive.com/static/images/info-icon.png?511915290926)
+
+
+
+### [Saks Global exits Chapter 11 as ‘Exemplar Luxury Group.’ Here are 5 other things it dumped along the way](https://www.retaildive.com/news/saks-global-exits-chapter-11-as-exemplar-luxury-group-here-are-5-other-t/822555/)
+
+
+
+The luxury retailer is starting over with a new name and fewer burdens, including less debt and a smaller footprint.
+
+
+
+
+
+
+
+By Daphne Howland •
+
+
+
+
+
+
+
+
+
+
+
+Updated July 2, 2026
+
 
 
 Latest in Financial News
 
 
-- [![A rental brand's fulfillment center with a racks of clothes.](https://imgproxy.divecdn.com/nzVjdmWSVAL7Uma8_j7N5ER1mrsG_gKI0VSdq38bqMo/g:ce/rs:fill:600:338:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9OLTQ1MTEuanBn.webp)](https://www.retaildive.com/news/nuuly-rental-urban-outfitters-second-quarter-earnings/829128/)
+- [![Models pose during NY Fashion Week in David's Bridal gowns on April 06, 2026 in NYC](https://imgproxy.divecdn.com/mkED7ZcL7u1pMJYV8Rk3v9BpygC1W4AW141FwwSZM1I/g:ce/rs:fill:600:338:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjcwMTQ5OTU3LmpwZ19yZXNpemUuanBn.webp)](https://www.retaildive.com/news/new-davids-bridal-cfo-focuses-finance-fundamentals-ai-transformation/831862/)
 
 
 
 
 
-[Nuuly drives Urban Outfitters’ record second-quarter revenue](https://www.retaildive.com/news/nuuly-rental-urban-outfitters-second-quarter-earnings/829128/)
-
-
-
-
-
-
-
-By Lara Ewen
-
-
-
-- [![The exterior of Bed Bath & Beyond's co-branded concept with The Container Store](https://imgproxy.divecdn.com/FG3zpc2E4Aw2tUBnNz5JmWjWcZx3cRPVVm50oWd_9Ek/g:ce/rs:fill:600:338:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8wNV9NQVlfTUIzX1RDU19GVF9XT1JUSDc2MDIuanBn.webp)](https://www.retaildive.com/news/bed-bath-beyond-turnaround-ambitions-transcend-home-retail/828492/)
-
-
-
-
-
-[Inside Bed Bath & Beyond’s ambitions to transcend retail](https://www.retaildive.com/news/bed-bath-beyond-turnaround-ambitions-transcend-home-retail/828492/)
+[New David’s Bridal CFO focuses on finance fundamentals](https://www.retaildive.com/news/new-davids-bridal-cfo-focuses-finance-fundamentals-ai-transformation/831862/)
 
 
 
@@ -406,17 +408,17 @@ By Lara Ewen
 
 
 
-By Caroline Jansen and Julia Himmel
+By Grace Noto
 
 
 
-- [![An orange and white Ulta Beauty storefront with a tree in front](https://imgproxy.divecdn.com/LC2SPV1K8al9y2AoVVuujEqT-SAq0vOuekRn4b2jCXs/g:nowe:0:51/c:3200:1807/rs:fill:600:338:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9JTUdfMjE0MS5qcGc=.webp)](https://www.retaildive.com/news/ulta-leans-into-exclusivity-q2/829056/)
+- [![Displayed assortment of Elfs on shelves with customized mugs and books.](https://imgproxy.divecdn.com/gyuLdlqggU6phXIhEvQUKBRMSZZOK3qsd3vAdfY11kg/g:ce/rs:fill:600:338:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9wbWFsbGVsZm9udGhlc2hlbGYuanBn.webp)](https://www.retaildive.com/news/1-800-flowers-sells-personalizationmallcom-things-remembered/831762/)
 
 
 
 
 
-[Ulta leans into exclusivity amid Target Beauty Studio competition](https://www.retaildive.com/news/ulta-leans-into-exclusivity-q2/829056/)
+[1-800-Flowers to sell PersonalizationMall.com, Things Remembered](https://www.retaildive.com/news/1-800-flowers-sells-personalizationmallcom-things-remembered/831762/)
 
 
 
@@ -428,13 +430,13 @@ By Dani James
 
 
 
-- [![A person wearing a Helly Hansen-branded wind breaker over looks a sea.](https://imgproxy.divecdn.com/UbedzX9_lq1DOcNwZg26dqRyJ9LwxKtDOiCs8RT9h0g/g:nowe:0:210/c:3200:1807/rs:fill:600:338:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9fQzVBODU0MV8xLmpwZw==.webp)](https://www.retaildive.com/news/arcteryx-vet-lead-helly-hansen-avon-north-america-acquired/829028/)
+- [![Common Cents Act pennies merchants cash](https://imgproxy.divecdn.com/HN3I9Zrye_Uy0Ie8wlfijJp_5xiqWiYM5BXZ_eCg16s/g:ce/rs:fill:600:338:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTU3ODU4OTIyLmpwZw==.webp)](https://www.retaildive.com/news/senate-passes-common-cents-bill/831674/)
 
 
 
 
 
-[The Weekly Closeout: Arc’teryx vet heads to Helly Hansen, Avon North America to be acquired](https://www.retaildive.com/news/arcteryx-vet-lead-helly-hansen-avon-north-america-acquired/829028/)
+[Senate passes Common Cents bill](https://www.retaildive.com/news/senate-passes-common-cents-bill/831674/)
 
 
 
@@ -442,7 +444,25 @@ By Dani James
 
 
 
-By Retail Dive Staff
+By Justin Bachman
+
+
+
+- [![A woman shops on her computer in front of a Christmas tree.](https://imgproxy.divecdn.com/nIdDBAFoI1T-GXrWBmrExm18UctIqAZ9g8bv3u4CWVQ/g:ce/rs:fill:600:338:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTgzOTgwNzM4LmpwZw==.webp)](https://www.retaildive.com/news/holiday-season-ecommerce-sales-growth-2026/831121/)
+
+
+
+
+
+[Consumers aren’t just buying gifts this holiday season. They’re stocking up on essentials.](https://www.retaildive.com/news/holiday-season-ecommerce-sales-growth-2026/831121/)
+
+
+
+
+
+
+
+By Lara Ewen
 
 
 
@@ -451,7 +471,7 @@ By Retail Dive Staff
 
 * * *
 
-[![Informa TechTarget](https://www.retaildive.com/static/img/ITechTarget-Logo.png?313321260226)](https://www.informatechtarget.com/)
+[![Informa TechTarget](https://www.retaildive.com/static/img/ITechTarget-Logo.png?511915290926)](https://www.informatechtarget.com/)
 
 
 This website is owned and operated by

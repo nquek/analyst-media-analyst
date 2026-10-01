@@ -131,42 +131,42 @@ _Don’t miss out on the latest Gap Inc. news! [Sign-up](https://www.gapinc.com/
 
 [Press Release](https://www.gapinc.com/en-us/news/pressrelease)
 
-[Read more about GapStudio Introduces Fall 2026, A Study in American Utility and Proportion](https://www.gapinc.com/en-us/articles/2026/08/gapstudio-introduces-fall-2026,-a-study-in-america)
-
-[Gap](https://www.gapinc.com/en-us/news/gap)
-
-### [GapStudio Introduces Fall 2026, A Study in American Utility and Proportion](https://www.gapinc.com/en-us/articles/2026/08/gapstudio-introduces-fall-2026,-a-study-in-america)
-
-August 28, 2026
-
-[Press Release](https://www.gapinc.com/en-us/news/pressrelease)
-
-[Read more about Gap Inc. Reports Second Quarter Fiscal 2026 Results](https://www.gapinc.com/en-us/articles/2026/08/gap-inc-reports-second-quarter-fiscal-2026-results)
-
-[Gap Inc.](https://www.gapinc.com/en-us/news/gap-inc)
-
-### [Gap Inc. Reports Second Quarter Fiscal 2026 Results](https://www.gapinc.com/en-us/articles/2026/08/gap-inc-reports-second-quarter-fiscal-2026-results)
-
-August 27, 2026
-
-[Press Release](https://www.gapinc.com/en-us/news/pressrelease)
-
-[Read more about Gap Inc. Announces Leadership Transition at Old Navy](https://www.gapinc.com/en-us/articles/2026/08/gap-inc-announces-leadership-transition-at-old-nav)
-
-[Gap Inc.](https://www.gapinc.com/en-us/news/gap-inc)
-
-### [Gap Inc. Announces Leadership Transition at Old Navy](https://www.gapinc.com/en-us/articles/2026/08/gap-inc-announces-leadership-transition-at-old-nav)
-
-August 27, 2026
-
-[Press Release](https://www.gapinc.com/en-us/news/pressrelease)
-
-[Read more about Old Navy Beauty Co. Launches Nationwide and Online, Your New Destination to Complete Your Look](https://www.gapinc.com/en-us/articles/2026/08/old-navy-beauty-co-launches-nationwide-and-online,)
+[Read more about Old Navy and Joseph Altuzarra Unveil a Romantic Collection That Brings Specialty American Design to Everyday Style](https://www.gapinc.com/en-us/articles/2026/09/old-navy-and-joseph-altuzarra-unveil-a-romantic-co)
 
 [Old Navy](https://www.gapinc.com/en-us/news/old-navy)
 
-### [Old Navy Beauty Co. Launches Nationwide and Online, Your New Destination to Complete Your Look](https://www.gapinc.com/en-us/articles/2026/08/old-navy-beauty-co-launches-nationwide-and-online,)
+### [Old Navy and Joseph Altuzarra Unveil a Romantic Collection That Brings Specialty American Design to Everyday Style](https://www.gapinc.com/en-us/articles/2026/09/old-navy-and-joseph-altuzarra-unveil-a-romantic-co)
 
-August 26, 2026
+September 29, 2026
+
+[Press Release](https://www.gapinc.com/en-us/news/pressrelease)
+
+[Read more about Gap Inc. Expands Investment in the Creative Community to Power San Francisco's Future](https://www.gapinc.com/en-us/articles/2026/09/gap-inc-expands-investment-in-the-creative-communi)
+
+[Gap Inc.](https://www.gapinc.com/en-us/news/gap-inc)
+
+### [Gap Inc. Expands Investment in the Creative Community to Power San Francisco's Future](https://www.gapinc.com/en-us/articles/2026/09/gap-inc-expands-investment-in-the-creative-communi)
+
+September 29, 2026
+
+[Press Release](https://www.gapinc.com/en-us/news/pressrelease)
+
+[Read more about Gap Inc. Debuts First Fashiontainment Partnership with Emerging Boy Band JYT](https://www.gapinc.com/en-us/articles/2026/09/gap-inc-debuts-first-fashiontainment-partnership-w)
+
+[Gap Inc.](https://www.gapinc.com/en-us/news/gap-inc)
+
+### [Gap Inc. Debuts First Fashiontainment Partnership with Emerging Boy Band JYT](https://www.gapinc.com/en-us/articles/2026/09/gap-inc-debuts-first-fashiontainment-partnership-w)
+
+September 22, 2026
+
+[Press Release](https://www.gapinc.com/en-us/news/pressrelease)
+
+[Read more about Gap Inc. Appoints Kirsten Green to Board of Directors](https://www.gapinc.com/en-us/articles/2026/09/gap-inc-appoints-kirsten-green-to-board-of-directo)
+
+[Gap Inc.](https://www.gapinc.com/en-us/news/gap-inc)
+
+### [Gap Inc. Appoints Kirsten Green to Board of Directors](https://www.gapinc.com/en-us/articles/2026/09/gap-inc-appoints-kirsten-green-to-board-of-directo)
+
+September 15, 2026
 
 [Back to top](https://www.gapinc.com/en-us/articles/2024/05/gap-inc-reports-first-quarter-fiscal-2024-results#page-top)

@@ -46,6 +46,16 @@ _Don’t miss out on the latest Gap Inc. news! [Sign-up](https://www.gapinc.com/
 
 [Press Release](https://www.gapinc.com/en-us/news/pressrelease)
 
+[Read more about Gap Inc. Appoints Kirsten Green to Board of Directors](https://www.gapinc.com/en-us/articles/2026/09/gap-inc-appoints-kirsten-green-to-board-of-directo)
+
+[Gap Inc.](https://www.gapinc.com/en-us/news/gap-inc)
+
+### [Gap Inc. Appoints Kirsten Green to Board of Directors](https://www.gapinc.com/en-us/articles/2026/09/gap-inc-appoints-kirsten-green-to-board-of-directo)
+
+September 15, 2026
+
+[Press Release](https://www.gapinc.com/en-us/news/pressrelease)
+
 [Read more about Gap Inc. Reports Second Quarter Fiscal 2026 Results](https://www.gapinc.com/en-us/articles/2026/08/gap-inc-reports-second-quarter-fiscal-2026-results)
 
 [Gap Inc.](https://www.gapinc.com/en-us/news/gap-inc)
@@ -73,15 +83,5 @@ August 27, 2026
 ### [Gap and Gap Factory Land on DoorDash Just in Time for First-Day Fits](https://www.gapinc.com/en-us/articles/2026/08/gap-and-gap-factory-land-on-doordash-just-in-time-)
 
 August 18, 2026
-
-[Company](https://www.gapinc.com/en-us/news/company)
-
-[Read more about Gap Inc. and Iconic Brands Nordic LLC Announce Strategic Partnership to Expand Across the Nordic and Baltic Markets](https://www.gapinc.com/en-us/articles/2026/08/gap-inc-and-iconic-brands-nordic-llc-announce-stra)
-
-[Gap Inc.](https://www.gapinc.com/en-us/news/gap-inc)
-
-### [Gap Inc. and Iconic Brands Nordic LLC Announce Strategic Partnership to Expand Across the Nordic and Baltic Markets](https://www.gapinc.com/en-us/articles/2026/08/gap-inc-and-iconic-brands-nordic-llc-announce-stra)
-
-August 17, 2026
 
 [Back to top](https://www.gapinc.com/en-us/articles/2024/05/evolving-media-marketing-at-gap-inc#page-top)
