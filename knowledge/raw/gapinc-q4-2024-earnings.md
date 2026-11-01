@@ -149,42 +149,42 @@ _Don’t miss out on the latest Gap Inc. news! [Sign-up](https://www.gapinc.com/
 
 [Press Release](https://www.gapinc.com/en-us/news/pressrelease)
 
-[Read more about Old Navy and Joseph Altuzarra Unveil a Romantic Collection That Brings Specialty American Design to Everyday Style](https://www.gapinc.com/en-us/articles/2026/09/old-navy-and-joseph-altuzarra-unveil-a-romantic-co)
-
-[Old Navy](https://www.gapinc.com/en-us/news/old-navy)
-
-### [Old Navy and Joseph Altuzarra Unveil a Romantic Collection That Brings Specialty American Design to Everyday Style](https://www.gapinc.com/en-us/articles/2026/09/old-navy-and-joseph-altuzarra-unveil-a-romantic-co)
-
-September 29, 2026
-
-[Press Release](https://www.gapinc.com/en-us/news/pressrelease)
-
-[Read more about Gap Inc. Expands Investment in the Creative Community to Power San Francisco's Future](https://www.gapinc.com/en-us/articles/2026/09/gap-inc-expands-investment-in-the-creative-communi)
+[Read more about Gap Inc. to Report Third Quarter Fiscal 2026 Results on November 19](https://www.gapinc.com/en-us/articles/2026/10/gap-inc-to-report-third-quarter-fiscal-2026-result)
 
 [Gap Inc.](https://www.gapinc.com/en-us/news/gap-inc)
 
-### [Gap Inc. Expands Investment in the Creative Community to Power San Francisco's Future](https://www.gapinc.com/en-us/articles/2026/09/gap-inc-expands-investment-in-the-creative-communi)
+### [Gap Inc. to Report Third Quarter Fiscal 2026 Results on November 19](https://www.gapinc.com/en-us/articles/2026/10/gap-inc-to-report-third-quarter-fiscal-2026-result)
 
-September 29, 2026
-
-[Press Release](https://www.gapinc.com/en-us/news/pressrelease)
-
-[Read more about Gap Inc. Debuts First Fashiontainment Partnership with Emerging Boy Band JYT](https://www.gapinc.com/en-us/articles/2026/09/gap-inc-debuts-first-fashiontainment-partnership-w)
-
-[Gap Inc.](https://www.gapinc.com/en-us/news/gap-inc)
-
-### [Gap Inc. Debuts First Fashiontainment Partnership with Emerging Boy Band JYT](https://www.gapinc.com/en-us/articles/2026/09/gap-inc-debuts-first-fashiontainment-partnership-w)
-
-September 22, 2026
+October 29, 2026
 
 [Press Release](https://www.gapinc.com/en-us/news/pressrelease)
 
-[Read more about Gap Inc. Appoints Kirsten Green to Board of Directors](https://www.gapinc.com/en-us/articles/2026/09/gap-inc-appoints-kirsten-green-to-board-of-directo)
+[Read more about Banana Republic Celebrates the Holiday Season with Actress and Musician Ella Hunt](https://www.gapinc.com/en-us/articles/2026/10/banana-republic-celebrates-the-holiday-season-with)
+
+[Banana Republic](https://www.gapinc.com/en-us/news/banana-republic)
+
+### [Banana Republic Celebrates the Holiday Season with Actress and Musician Ella Hunt](https://www.gapinc.com/en-us/articles/2026/10/banana-republic-celebrates-the-holiday-season-with)
+
+October 27, 2026
+
+[Press Release](https://www.gapinc.com/en-us/news/pressrelease)
+
+[Read more about Gap Inc. Reimagines Holiday Hiring with AI Tools to Help  Connect Talent with its Iconic Brands](https://www.gapinc.com/en-us/articles/2026/10/gap-inc-reimagines-holiday-hiring-with-ai-tools-to)
 
 [Gap Inc.](https://www.gapinc.com/en-us/news/gap-inc)
 
-### [Gap Inc. Appoints Kirsten Green to Board of Directors](https://www.gapinc.com/en-us/articles/2026/09/gap-inc-appoints-kirsten-green-to-board-of-directo)
+### [Gap Inc. Reimagines Holiday Hiring with AI Tools to Help  Connect Talent with its Iconic Brands](https://www.gapinc.com/en-us/articles/2026/10/gap-inc-reimagines-holiday-hiring-with-ai-tools-to)
 
-September 15, 2026
+October 23, 2026
+
+[Press Release](https://www.gapinc.com/en-us/news/pressrelease)
+
+[Read more about Gap and Victoria Beckham Unveil Their Second Collection for Fall/Winter 2026](https://www.gapinc.com/en-us/articles/2026/10/gap-and-victoria-beckham-unveil-their-second-colle)
+
+[Gap](https://www.gapinc.com/en-us/news/gap)
+
+### [Gap and Victoria Beckham Unveil Their Second Collection for Fall/Winter 2026](https://www.gapinc.com/en-us/articles/2026/10/gap-and-victoria-beckham-unveil-their-second-colle)
+
+October 20, 2026
 
 [Back to top](https://www.gapinc.com/en-us/articles/2025/03/gap-inc-reports-fourth-quarter-and-fiscal-2024-res#page-top)

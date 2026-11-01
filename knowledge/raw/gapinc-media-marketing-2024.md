@@ -46,6 +46,16 @@ _Don’t miss out on the latest Gap Inc. news! [Sign-up](https://www.gapinc.com/
 
 [Press Release](https://www.gapinc.com/en-us/news/pressrelease)
 
+[Read more about Gap Inc. to Report Third Quarter Fiscal 2026 Results on November 19](https://www.gapinc.com/en-us/articles/2026/10/gap-inc-to-report-third-quarter-fiscal-2026-result)
+
+[Gap Inc.](https://www.gapinc.com/en-us/news/gap-inc)
+
+### [Gap Inc. to Report Third Quarter Fiscal 2026 Results on November 19](https://www.gapinc.com/en-us/articles/2026/10/gap-inc-to-report-third-quarter-fiscal-2026-result)
+
+October 29, 2026
+
+[Press Release](https://www.gapinc.com/en-us/news/pressrelease)
+
 [Read more about Gap Inc. Appoints Kirsten Green to Board of Directors](https://www.gapinc.com/en-us/articles/2026/09/gap-inc-appoints-kirsten-green-to-board-of-directo)
 
 [Gap Inc.](https://www.gapinc.com/en-us/news/gap-inc)
@@ -73,15 +83,5 @@ August 27, 2026
 ### [Gap Inc. Announces Leadership Transition at Old Navy](https://www.gapinc.com/en-us/articles/2026/08/gap-inc-announces-leadership-transition-at-old-nav)
 
 August 27, 2026
-
-[Press Release](https://www.gapinc.com/en-us/news/pressrelease)
-
-[Read more about Gap and Gap Factory Land on DoorDash Just in Time for First-Day Fits](https://www.gapinc.com/en-us/articles/2026/08/gap-and-gap-factory-land-on-doordash-just-in-time-)
-
-[Gap](https://www.gapinc.com/en-us/news/gap)
-
-### [Gap and Gap Factory Land on DoorDash Just in Time for First-Day Fits](https://www.gapinc.com/en-us/articles/2026/08/gap-and-gap-factory-land-on-doordash-just-in-time-)
-
-August 18, 2026
 
 [Back to top](https://www.gapinc.com/en-us/articles/2024/05/evolving-media-marketing-at-gap-inc#page-top)
