@@ -149,42 +149,42 @@ _Don’t miss out on the latest Gap Inc. news! [Sign-up](https://www.gapinc.com/
 
 [Press Release](https://www.gapinc.com/en-us/news/pressrelease)
 
-[Read more about Gap Inc. to Report Third Quarter Fiscal 2026 Results on November 19](https://www.gapinc.com/en-us/articles/2026/10/gap-inc-to-report-third-quarter-fiscal-2026-result)
+[Read more about Gap Inc. Taps AI to Help Keep Holiday Shopping Running Smoothly](https://www.gapinc.com/en-us/articles/2026/11/gap-inc-taps-ai-to-help-keep-holiday-shopping-runn)
 
 [Gap Inc.](https://www.gapinc.com/en-us/news/gap-inc)
 
-### [Gap Inc. to Report Third Quarter Fiscal 2026 Results on November 19](https://www.gapinc.com/en-us/articles/2026/10/gap-inc-to-report-third-quarter-fiscal-2026-result)
+### [Gap Inc. Taps AI to Help Keep Holiday Shopping Running Smoothly](https://www.gapinc.com/en-us/articles/2026/11/gap-inc-taps-ai-to-help-keep-holiday-shopping-runn)
 
-October 29, 2026
-
-[Press Release](https://www.gapinc.com/en-us/news/pressrelease)
-
-[Read more about Banana Republic Celebrates the Holiday Season with Actress and Musician Ella Hunt](https://www.gapinc.com/en-us/articles/2026/10/banana-republic-celebrates-the-holiday-season-with)
-
-[Banana Republic](https://www.gapinc.com/en-us/news/banana-republic)
-
-### [Banana Republic Celebrates the Holiday Season with Actress and Musician Ella Hunt](https://www.gapinc.com/en-us/articles/2026/10/banana-republic-celebrates-the-holiday-season-with)
-
-October 27, 2026
+November 25, 2026
 
 [Press Release](https://www.gapinc.com/en-us/news/pressrelease)
 
-[Read more about Gap Inc. Reimagines Holiday Hiring with AI Tools to Help  Connect Talent with its Iconic Brands](https://www.gapinc.com/en-us/articles/2026/10/gap-inc-reimagines-holiday-hiring-with-ai-tools-to)
+[Read more about Gap Inc. Reports Third Quarter Fiscal 2026 Results](https://www.gapinc.com/en-us/articles/2026/11/gap-inc-reports-third-quarter-fiscal-2026-results)
 
 [Gap Inc.](https://www.gapinc.com/en-us/news/gap-inc)
 
-### [Gap Inc. Reimagines Holiday Hiring with AI Tools to Help  Connect Talent with its Iconic Brands](https://www.gapinc.com/en-us/articles/2026/10/gap-inc-reimagines-holiday-hiring-with-ai-tools-to)
+### [Gap Inc. Reports Third Quarter Fiscal 2026 Results](https://www.gapinc.com/en-us/articles/2026/11/gap-inc-reports-third-quarter-fiscal-2026-results)
 
-October 23, 2026
+November 19, 2026
 
 [Press Release](https://www.gapinc.com/en-us/news/pressrelease)
 
-[Read more about Gap and Victoria Beckham Unveil Their Second Collection for Fall/Winter 2026](https://www.gapinc.com/en-us/articles/2026/10/gap-and-victoria-beckham-unveil-their-second-colle)
+[Read more about Gap Inc. Appoints Ashley Kechter as Brand President and CEO of Athleta](https://www.gapinc.com/en-us/articles/2026/11/gap-inc-appoints-ashley-kechter-as-brand-president)
+
+[Gap Inc.](https://www.gapinc.com/en-us/news/gap-inc)
+
+### [Gap Inc. Appoints Ashley Kechter as Brand President and CEO of Athleta](https://www.gapinc.com/en-us/articles/2026/11/gap-inc-appoints-ashley-kechter-as-brand-president)
+
+November 19, 2026
+
+[Press Release](https://www.gapinc.com/en-us/news/pressrelease)
+
+[Read more about GapStudio Winter 2026 Capsule Collection](https://www.gapinc.com/en-us/articles/2026/11/gapstudio-winter-2026-capsule-collection)
 
 [Gap](https://www.gapinc.com/en-us/news/gap)
 
-### [Gap and Victoria Beckham Unveil Their Second Collection for Fall/Winter 2026](https://www.gapinc.com/en-us/articles/2026/10/gap-and-victoria-beckham-unveil-their-second-colle)
+### [GapStudio Winter 2026 Capsule Collection](https://www.gapinc.com/en-us/articles/2026/11/gapstudio-winter-2026-capsule-collection)
 
-October 20, 2026
+November 18, 2026
 
 [Back to top](https://www.gapinc.com/en-us/articles/2025/03/gap-inc-reports-fourth-quarter-and-fiscal-2024-res#page-top)

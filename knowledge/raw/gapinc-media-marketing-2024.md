@@ -46,6 +46,36 @@ _Don’t miss out on the latest Gap Inc. news! [Sign-up](https://www.gapinc.com/
 
 [Press Release](https://www.gapinc.com/en-us/news/pressrelease)
 
+[Read more about Gap Inc. Reports Third Quarter Fiscal 2026 Results](https://www.gapinc.com/en-us/articles/2026/11/gap-inc-reports-third-quarter-fiscal-2026-results)
+
+[Gap Inc.](https://www.gapinc.com/en-us/news/gap-inc)
+
+### [Gap Inc. Reports Third Quarter Fiscal 2026 Results](https://www.gapinc.com/en-us/articles/2026/11/gap-inc-reports-third-quarter-fiscal-2026-results)
+
+November 19, 2026
+
+[Press Release](https://www.gapinc.com/en-us/news/pressrelease)
+
+[Read more about Gap Inc. Appoints Ashley Kechter as Brand President and CEO of Athleta](https://www.gapinc.com/en-us/articles/2026/11/gap-inc-appoints-ashley-kechter-as-brand-president)
+
+[Gap Inc.](https://www.gapinc.com/en-us/news/gap-inc)
+
+### [Gap Inc. Appoints Ashley Kechter as Brand President and CEO of Athleta](https://www.gapinc.com/en-us/articles/2026/11/gap-inc-appoints-ashley-kechter-as-brand-president)
+
+November 19, 2026
+
+[Press Release](https://www.gapinc.com/en-us/news/pressrelease)
+
+[Read more about Gap Inc. Announces Fourth Quarter Dividend](https://www.gapinc.com/en-us/articles/2026/11/gap-inc-announces-fourth-quarter-dividend)
+
+[Gap Inc.](https://www.gapinc.com/en-us/news/gap-inc)
+
+### [Gap Inc. Announces Fourth Quarter Dividend](https://www.gapinc.com/en-us/articles/2026/11/gap-inc-announces-fourth-quarter-dividend)
+
+November 10, 2026
+
+[Press Release](https://www.gapinc.com/en-us/news/pressrelease)
+
 [Read more about Gap Inc. to Report Third Quarter Fiscal 2026 Results on November 19](https://www.gapinc.com/en-us/articles/2026/10/gap-inc-to-report-third-quarter-fiscal-2026-result)
 
 [Gap Inc.](https://www.gapinc.com/en-us/news/gap-inc)
@@ -53,35 +83,5 @@ _Don’t miss out on the latest Gap Inc. news! [Sign-up](https://www.gapinc.com/
 ### [Gap Inc. to Report Third Quarter Fiscal 2026 Results on November 19](https://www.gapinc.com/en-us/articles/2026/10/gap-inc-to-report-third-quarter-fiscal-2026-result)
 
 October 29, 2026
-
-[Press Release](https://www.gapinc.com/en-us/news/pressrelease)
-
-[Read more about Gap Inc. Appoints Kirsten Green to Board of Directors](https://www.gapinc.com/en-us/articles/2026/09/gap-inc-appoints-kirsten-green-to-board-of-directo)
-
-[Gap Inc.](https://www.gapinc.com/en-us/news/gap-inc)
-
-### [Gap Inc. Appoints Kirsten Green to Board of Directors](https://www.gapinc.com/en-us/articles/2026/09/gap-inc-appoints-kirsten-green-to-board-of-directo)
-
-September 15, 2026
-
-[Press Release](https://www.gapinc.com/en-us/news/pressrelease)
-
-[Read more about Gap Inc. Reports Second Quarter Fiscal 2026 Results](https://www.gapinc.com/en-us/articles/2026/08/gap-inc-reports-second-quarter-fiscal-2026-results)
-
-[Gap Inc.](https://www.gapinc.com/en-us/news/gap-inc)
-
-### [Gap Inc. Reports Second Quarter Fiscal 2026 Results](https://www.gapinc.com/en-us/articles/2026/08/gap-inc-reports-second-quarter-fiscal-2026-results)
-
-August 27, 2026
-
-[Press Release](https://www.gapinc.com/en-us/news/pressrelease)
-
-[Read more about Gap Inc. Announces Leadership Transition at Old Navy](https://www.gapinc.com/en-us/articles/2026/08/gap-inc-announces-leadership-transition-at-old-nav)
-
-[Gap Inc.](https://www.gapinc.com/en-us/news/gap-inc)
-
-### [Gap Inc. Announces Leadership Transition at Old Navy](https://www.gapinc.com/en-us/articles/2026/08/gap-inc-announces-leadership-transition-at-old-nav)
-
-August 27, 2026
 
 [Back to top](https://www.gapinc.com/en-us/articles/2024/05/evolving-media-marketing-at-gap-inc#page-top)

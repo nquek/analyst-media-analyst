@@ -24,11 +24,10 @@ Tech Weekly Every Thursday
 
 Operations Weekly Every Monday
 
-By signing up to receive our newsletter, you agree to our
-[Terms of Use](https://www.informatechtarget.com/terms-of-use/) and
-[Privacy Policy](https://www.informatechtarget.com/privacy-policy/). You can unsubscribe at anytime.
 
-[![Informa Tech Target Logo](https://d12v9rtnomnebu.cloudfront.net/logo/ITechTarget-Orbit-W_rgb.png)Informa TechTarget\|](https://www.informatechtarget.com/)
+By signing up to receive our newsletter, you agree to our [Terms of Use](https://www.informatechtarget.com/terms-of-use/) and [Privacy Policy](https://www.informatechtarget.com/privacy-policy/). You can unsubscribe at anytime.
+
+[![Informa TechTarget Logo](https://d12v9rtnomnebu.cloudfront.net/logo/ITechTarget-Orbit-W_rgb.png)Informa TechTarget\|](https://www.informatechtarget.com/)
 
 - [CX Dive](https://www.customerexperiencedive.com/)
 - [Grocery Dive](https://www.grocerydive.com/)
@@ -39,7 +38,7 @@ By signing up to receive our newsletter, you agree to our
 
 Search
 
-![](https://www.retaildive.com/static/img/menu_icons/close.svg?051915301026)![](https://www.retaildive.com/static/img/menu_icons/ai_search.svg?051915301026)
+![](https://www.retaildive.com/static/img/menu_icons/close.svg?051915011226)![](https://www.retaildive.com/static/img/menu_icons/ai_search.svg?051915011226)
 
 ## People also ask
 
@@ -63,25 +62,25 @@ Published March 7, 2025
 
 [Daphne Howland](https://www.retaildive.com/editors/daphne/) Lead Reporter
 
-- ![](https://www.retaildive.com/static/img/social_icons/share-icon.svg?061915301026)Share
+- ![](https://www.retaildive.com/static/img/social_icons/share-icon.svg?051915011226)Share
 
 
-  - ![](https://www.retaildive.com/static/img/social_icons/share_dropdown/share-link-box.svg?061915301026)Copy link
-  - [![](https://www.retaildive.com/static/img/social_icons/share_dropdown/email.svg?061915301026)Email](mailto:?Subject=Old%20Navy%2C%20Gap%20lead%20comeback%20as%20Athleta%20drags&Body=https%3A//www.retaildive.com/news/old-navy-gap-lead-comeback-athleta-sales-down-q4/741856/)
-  - [![](https://www.retaildive.com/static/img/social_icons/share_dropdown/linkedin.svg?061915301026)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A//www.retaildive.com/news/old-navy-gap-lead-comeback-athleta-sales-down-q4/741856/&title=Old%20Navy%2C%20Gap%20lead%20comeback%20as%20Athleta%20drags)
-  - [![](https://www.retaildive.com/static/img/social_icons/share_dropdown/x.svg?061915301026)X/Twitter](https://twitter.com/intent/tweet?text=Old%20Navy%2C%20Gap%20lead%20comeback%20as%20Athleta%20drags%20https%3A//www.retaildive.com/news/old-navy-gap-lead-comeback-athleta-sales-down-q4/741856/%20via%20@RetailDive)
-  - [![](https://www.retaildive.com/static/img/social_icons/share_dropdown/facebook.svg?061915301026)Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//www.retaildive.com/news/old-navy-gap-lead-comeback-athleta-sales-down-q4/741856/)
-  - ![](https://www.retaildive.com/static/img/social_icons/share_dropdown/print.svg?061915301026)Print
+  - ![](https://www.retaildive.com/static/img/social_icons/share_dropdown/share-link-box.svg?051915011226)Copy link
+  - [![](https://www.retaildive.com/static/img/social_icons/share_dropdown/email.svg?051915011226)Email](mailto:?Subject=Old%20Navy%2C%20Gap%20lead%20comeback%20as%20Athleta%20drags&Body=https%3A//www.retaildive.com/news/old-navy-gap-lead-comeback-athleta-sales-down-q4/741856/)
+  - [![](https://www.retaildive.com/static/img/social_icons/share_dropdown/linkedin.svg?051915011226)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A//www.retaildive.com/news/old-navy-gap-lead-comeback-athleta-sales-down-q4/741856/&title=Old%20Navy%2C%20Gap%20lead%20comeback%20as%20Athleta%20drags)
+  - [![](https://www.retaildive.com/static/img/social_icons/share_dropdown/x.svg?051915011226)X/Twitter](https://twitter.com/intent/tweet?text=Old%20Navy%2C%20Gap%20lead%20comeback%20as%20Athleta%20drags%20https%3A//www.retaildive.com/news/old-navy-gap-lead-comeback-athleta-sales-down-q4/741856/%20via%20@RetailDive)
+  - [![](https://www.retaildive.com/static/img/social_icons/share_dropdown/facebook.svg?051915011226)Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//www.retaildive.com/news/old-navy-gap-lead-comeback-athleta-sales-down-q4/741856/)
+  - ![](https://www.retaildive.com/static/img/social_icons/share_dropdown/print.svg?051915011226)Print
 
-- [![](https://www.retaildive.com/static/img/social_icons/article_page/license-icon.svg?061915301026)License](https://www.retaildive.com/selfservice/article-licensing/submit/?newspostUrl=https://www.retaildive.com/news/old-navy-gap-lead-comeback-athleta-sales-down-q4/741856/)
-- [![](https://www.retaildive.com/static/img/social_icons/article_page/bookmark-add.svg?061915301026)Add us on Google](https://www.google.com/preferences/source?q=https://www.retaildive.com)
+- [![](https://www.retaildive.com/static/img/social_icons/article_page/license-icon.svg?051915011226)License](https://www.retaildive.com/selfservice/article-licensing/submit/?newspostUrl=https://www.retaildive.com/news/old-navy-gap-lead-comeback-athleta-sales-down-q4/741856/)
+- [![](https://www.retaildive.com/static/img/social_icons/article_page/bookmark-add.svg?051915011226)Add us on Google](https://www.google.com/preferences/source?q=https://www.retaildive.com)
 
 ![An apparel store with merchandise arranged in rainbow colors.](https://imgproxy.divecdn.com/a2iqfaFW9ui7PzjNE8pdgSuci4lO0jwerMeKeL_Z_48/g:nowe:31:110/c:1228:694/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8xXzV2dmdVZGYuanBlZw==.webp)
 
 Comparable sales at Gap soared 7% compared to last year.
 Courtesy of Gap Inc.
 
-![](https://www.retaildive.com/static/img/play.svg?051915301026)
+![](https://www.retaildive.com/static/img/play.svg?051915011226)
 Listen to the article
 
 
@@ -136,17 +135,17 @@ March 29, 2024
 •
 Dec. 8, 2023
 
-- [![](https://www.retaildive.com/static/img/social_icons/article_page/bookmark-add.svg?061915301026)Add us on Google](https://www.google.com/preferences/source?q=https://www.retaildive.com)
-- ![](https://www.retaildive.com/static/img/social_icons/share-icon.svg?061915301026)Share
+- [![](https://www.retaildive.com/static/img/social_icons/article_page/bookmark-add.svg?051915011226)Add us on Google](https://www.google.com/preferences/source?q=https://www.retaildive.com)
+- ![](https://www.retaildive.com/static/img/social_icons/share-icon.svg?051915011226)Share
 
 
-  - ![](https://www.retaildive.com/static/img/social_icons/share_dropdown/share-link-box.svg?061915301026)Copy link
-  - [![](https://www.retaildive.com/static/img/social_icons/share_dropdown/email.svg?061915301026)Email](mailto:?Subject=Old%20Navy%2C%20Gap%20lead%20comeback%20as%20Athleta%20drags&Body=https%3A//www.retaildive.com/news/old-navy-gap-lead-comeback-athleta-sales-down-q4/741856/)
-  - [![](https://www.retaildive.com/static/img/social_icons/share_dropdown/linkedin.svg?061915301026)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A//www.retaildive.com/news/old-navy-gap-lead-comeback-athleta-sales-down-q4/741856/&title=Old%20Navy%2C%20Gap%20lead%20comeback%20as%20Athleta%20drags)
-  - [![](https://www.retaildive.com/static/img/social_icons/share_dropdown/x.svg?061915301026)X/Twitter](https://twitter.com/intent/tweet?text=Old%20Navy%2C%20Gap%20lead%20comeback%20as%20Athleta%20drags%20https%3A//www.retaildive.com/news/old-navy-gap-lead-comeback-athleta-sales-down-q4/741856/%20via%20@RetailDive)
-  - [![](https://www.retaildive.com/static/img/social_icons/share_dropdown/facebook.svg?061915301026)Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//www.retaildive.com/news/old-navy-gap-lead-comeback-athleta-sales-down-q4/741856/)
-  - ![](https://www.retaildive.com/static/img/social_icons/share_dropdown/print.svg?061915301026)Print
-  - [![](https://www.retaildive.com/static/img/social_icons/article_page/cart.svg?061915301026)License](https://www.retaildive.com/selfservice/article-licensing/submit/?newspostUrl=https://www.retaildive.com/news/old-navy-gap-lead-comeback-athleta-sales-down-q4/741856/)
+  - ![](https://www.retaildive.com/static/img/social_icons/share_dropdown/share-link-box.svg?051915011226)Copy link
+  - [![](https://www.retaildive.com/static/img/social_icons/share_dropdown/email.svg?051915011226)Email](mailto:?Subject=Old%20Navy%2C%20Gap%20lead%20comeback%20as%20Athleta%20drags&Body=https%3A//www.retaildive.com/news/old-navy-gap-lead-comeback-athleta-sales-down-q4/741856/)
+  - [![](https://www.retaildive.com/static/img/social_icons/share_dropdown/linkedin.svg?051915011226)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A//www.retaildive.com/news/old-navy-gap-lead-comeback-athleta-sales-down-q4/741856/&title=Old%20Navy%2C%20Gap%20lead%20comeback%20as%20Athleta%20drags)
+  - [![](https://www.retaildive.com/static/img/social_icons/share_dropdown/x.svg?051915011226)X/Twitter](https://twitter.com/intent/tweet?text=Old%20Navy%2C%20Gap%20lead%20comeback%20as%20Athleta%20drags%20https%3A//www.retaildive.com/news/old-navy-gap-lead-comeback-athleta-sales-down-q4/741856/%20via%20@RetailDive)
+  - [![](https://www.retaildive.com/static/img/social_icons/share_dropdown/facebook.svg?051915011226)Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//www.retaildive.com/news/old-navy-gap-lead-comeback-athleta-sales-down-q4/741856/)
+  - ![](https://www.retaildive.com/static/img/social_icons/share_dropdown/print.svg?051915011226)Print
+  - [![](https://www.retaildive.com/static/img/social_icons/article_page/cart.svg?051915011226)License](https://www.retaildive.com/selfservice/article-licensing/submit/?newspostUrl=https://www.retaildive.com/news/old-navy-gap-lead-comeback-athleta-sales-down-q4/741856/)
 
 Filed Under:[Financial News](https://www.retaildive.com/topic/financial-news/), [Holidays](https://www.retaildive.com/topic/holiday-shopping-season/)
 
@@ -162,9 +161,8 @@ Email:
 - Select Newsletter:[ ] Tech WeeklyEvery Thursday
 - Select Newsletter:[ ] Operations WeeklyEvery Monday
 - Select user consent:[ ]
-By signing up to receive our newsletter, you agree to our
-[Terms of Use](https://www.informatechtarget.com/terms-of-use/) and
-[Privacy Policy](https://www.informatechtarget.com/privacy-policy/). You can unsubscribe at anytime.
+
+By signing up to receive our newsletter, you agree to our [Terms of Use](https://www.informatechtarget.com/terms-of-use/) and [Privacy Policy](https://www.informatechtarget.com/privacy-policy/). You can unsubscribe at anytime.
 
 
 Sign upA valid email address is required.Please select at least one newsletter.
@@ -173,27 +171,19 @@ Sign upA valid email address is required.Please select at least one newsletter.
 
 ### Editors’ picks
 
-- [![Three customers shop at a Target store.](https://imgproxy.divecdn.com/BbH_5KLg2LMp54zJpPM2oB59py6XLWPKYyCSBMTVLE0/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9UYXJnZXQtSG9saWRheS0yMDI0LTE4LmpwZw==.webp)](https://www.retaildive.com/news/target-retail-holiday-season-performance/831858/)![Image attribution tooltip](https://www.retaildive.com/static/images/info-icon.png?051915301026)
+- [![Wedding couple holding hands](https://imgproxy.divecdn.com/2sSl2yeERVRduplRLBgnqj_XvbqU4noPWzYc0lbZivI/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzk3NTc0Nzg5LmpwZ19yZXNpemUuanBn.webp)](https://www.retaildive.com/news/glp1-users-apparel-retailers-rethink-everything-returns-davids-bridal/831835/)![Image attribution tooltip](https://www.retaildive.com/static/images/info-icon.png?051915011226)
 
-Courtesy of Target
+Getty Images
 
-![Image attribution tooltip](https://www.retaildive.com/static/images/info-icon.png?051915301026)
-
-
-
-### [Target’s turnaround has seen early success. Now come the holidays.](https://www.retaildive.com/news/target-retail-holiday-season-performance/831858/)
+![Image attribution tooltip](https://www.retaildive.com/static/images/info-icon.png?051915011226)
 
 
 
-The mass retailer’s performance in recent quarters pleased analysts. But can it deliver the gift of consistency and value to consumers in Q4?
+### [How GLP-1 users are forcing retailers to rethink everything](https://www.retaildive.com/news/glp1-users-apparel-retailers-rethink-everything-returns-davids-bridal/831835/)
 
 
 
-
-
-
-
-By Dani James •
+Wide adoption of the medication has changed consumer behavior — from how shoppers think about sizing, to how they shop online. Can retail keep up?
 
 
 
@@ -201,25 +191,7 @@ By Dani James •
 
 
 
-Oct. 6, 2026
-
-- [![An illustration of a person hanging onto a coin in rough seas.](https://imgproxy.divecdn.com/plibbgyrAxx0V2tx2DsfgHAuxpZU3TDB7jy78vBrvM8/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9iYW5rcnVwdGN5dHJhY2tlcl9WMl9yZXRhaWxkaXZlLnBuZw==.webp)](https://www.retaildive.com/news/running-list-major-retail-bankruptcies/624502/)![Image attribution tooltip](https://www.retaildive.com/static/images/info-icon.png?051915301026)
-
-Adeline Kon/Retail Dive
-
-![Image attribution tooltip](https://www.retaildive.com/static/images/info-icon.png?051915301026)
-
-
-
-Tracker
-
-
-
-### [The running list of major retail bankruptcies](https://www.retaildive.com/news/running-list-major-retail-bankruptcies/624502/)
-
-
-
-In recent months, QVC exited bankruptcy and Sleep Number went through with its Chapter 11 plan to merge with Canadian company Sleep Country.
+By Kaarin Moore •
 
 
 
@@ -227,7 +199,30 @@ In recent months, QVC exited bankruptcy and Sleep Number went through with its C
 
 
 
-By Retail Dive Staff •
+Oct. 5, 2026
+
+- [![Shoppers pause at an acquarium tank inside a Scheels store in Colorado Springs, Colorado.](https://imgproxy.divecdn.com/GhseBxJhrOxwbF2MYkeLjN6plmkKltwTTOZRXLlRZQ4/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9JTUdfOTY2M19JeEgzS3N5LmpwZw==.webp)](https://www.retaildive.com/news/scheels-store-experience-retail-best-kept-secret/831211/)![Image attribution tooltip](https://www.retaildive.com/static/images/info-icon.png?051915011226)
+
+Cara Salpini/Retail Dive
+
+![Image attribution tooltip](https://www.retaildive.com/static/images/info-icon.png?051915011226)
+
+
+
+
+
+Column
+
+
+
+
+
+
+### [Reporter’s notebook: Inside Scheels’ sporting goods wonderland](https://www.retaildive.com/news/scheels-store-experience-retail-best-kept-secret/831211/)
+
+
+
+Come for the sporting goods, stay for the animatronic Abe Lincoln. And whatever you do, don’t expect your average retail experience.
 
 
 
@@ -235,12 +230,15 @@ By Retail Dive Staff •
 
 
 
+By Cara Salpini •
 
 
 
 
-Updated Sept. 29, 2026
 
+
+
+Oct. 13, 2026
 
 
 ### Retail Dive news delivered to your inbox
@@ -255,9 +253,8 @@ Email:
 - Select Newsletter:[ ] Tech WeeklyEvery Thursday
 - Select Newsletter:[ ] Operations WeeklyEvery Monday
 - Select user consent:[ ]
-By signing up to receive our newsletter, you agree to our
-[Terms of Use](https://www.informatechtarget.com/terms-of-use/) and
-[Privacy Policy](https://www.informatechtarget.com/privacy-policy/). You can unsubscribe at anytime.
+
+By signing up to receive our newsletter, you agree to our [Terms of Use](https://www.informatechtarget.com/terms-of-use/) and [Privacy Policy](https://www.informatechtarget.com/privacy-policy/). You can unsubscribe at anytime.
 
 
 Sign upA valid email address is required.Please select at least one newsletter.
@@ -270,61 +267,53 @@ Sign upA valid email address is required.Please select at least one newsletter.
 
 \| [Post a press release](https://www.retaildive.com/press-release/get-started/)
 
-[Six in ten US AI-assisted shoppers reject products on AI’s advice, Attest finds\\
+[LEAFIO AI Launches Forecast Assistant to Explain AI-Generated Retail Demand Forecasts\\
 \\
 \\
-From Attest\\
+From LEAFIO AI\\
 \\
-October 28, 2026\\
+December 01, 2026\\
 \\
-![Attest logo](https://res.cloudinary.com/dmgi9movl/image/upload/c_fit/v1793208364/press_release/assets/company_logos/Attest_LogoLockup_BlackRGB300_w9mt47.png)](https://www.retaildive.com/press-release/20261028-six-in-ten-us-ai-assisted-shoppers-reject-products-on-ais-advice-attest-f/) [Dove leads YouGov’s 2026 U.S. personal care and beauty brand rankings as Vaseline posts bigges…\\
-\\
-\\
-From YouGov\\
-\\
-October 20, 2026\\
-\\
-![YouGov logo](https://res.cloudinary.com/dmgi9movl/image/upload/c_fit/v1792437959/press_release/assets/company_logos/yougov-logo-250x250_1_xpjaxy.jpg)](https://www.retaildive.com/press-release/20261019-dove-leads-yougovs-2026-us-personal-care-and-beauty-brand-rankings-as-va/) [Opia Expands U.S. Club Channel Strategy\\
+![LEAFIO AI logo](https://res.cloudinary.com/dmgi9movl/image/upload/c_fit/v1796141325/press_release/assets/company_logos/logo_u1wkay.png)](https://www.retaildive.com/press-release/20261130-leafio-ai-launches-forecast-assistant-to-explain-ai-generated-retail-demand-1/) [VivoChat Launches AI Customer Support Platform with a Dedicated Shopify App\\
 \\
 \\
-From Opia\\
+From VivoChat\\
 \\
-October 14, 2026\\
+November 19, 2026\\
 \\
-![Opia logo](https://res.cloudinary.com/dmgi9movl/image/upload/c_fit/v1791989901/press_release/assets/company_logos/OPIA-logo-red_jaezte.jpg)](https://www.retaildive.com/press-release/20261013-opia-expands-us-club-channel-strategy/) [Tersus Solutions Names Matt Williams Chief Operating Officer\\
+![VivoChat logo](https://res.cloudinary.com/dmgi9movl/image/upload/c_fit/v1795079018/press_release/assets/company_logos/logo_k2vspz.png)](https://www.retaildive.com/press-release/20261119-vivochat-launches-ai-customer-support-platform-with-a-dedicated-shopify-app-1/) [MeAgain Announces a New Quarterly Benchmark for Trending GLP-1 Products and Brands\\
 \\
 \\
-From Tersus Solutions\\
+From MeAgain\\
 \\
-October 13, 2026\\
+November 17, 2026\\
 \\
-![Tersus Solutions logo](https://res.cloudinary.com/dmgi9movl/image/upload/c_fit/v1791903081/press_release/assets/company_logos/Untitled_design_1_fgbzxg.png)](https://www.retaildive.com/press-release/20261013-tersus-solutions-names-matt-williams-chief-operating-officer/)
+![MeAgain logo](https://res.cloudinary.com/dmgi9movl/image/upload/c_fit/v1794872045/press_release/assets/company_logos/MeAgain-logo-black-on-white-2048_m2s5lm.png)](https://www.retaildive.com/press-release/20261116-meagain-announces-a-new-quarterly-benchmark-for-trending-glp-1-products-and-1/) [Shared Power Banks: From a Charging Cable to a Smart Charging Cabinet\\
+\\
+\\
+From 深圳市中新力电子科技有限公司\\
+\\
+November 13, 2026\\
+\\
+![深圳市中新力电子科技有限公司 logo](https://res.cloudinary.com/dmgi9movl/image/upload/c_fit/v1794476611/press_release/assets/company_logos/b8d7d66fe2cad86b501204c711d81c41_mj8urg.jpg)](https://www.retaildive.com/press-release/20261112-shared-power-banks-from-a-charging-cable-to-a-smart-charging-cabinet-1/)
 
 
 Editors’ picks
 
 
-- [![Three customers shop at a Target store.](https://imgproxy.divecdn.com/BbH_5KLg2LMp54zJpPM2oB59py6XLWPKYyCSBMTVLE0/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9UYXJnZXQtSG9saWRheS0yMDI0LTE4LmpwZw==.webp)](https://www.retaildive.com/news/target-retail-holiday-season-performance/831858/)![Image attribution tooltip](https://www.retaildive.com/static/images/info-icon.png?051915301026)
+- [![Wedding couple holding hands](https://imgproxy.divecdn.com/2sSl2yeERVRduplRLBgnqj_XvbqU4noPWzYc0lbZivI/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzk3NTc0Nzg5LmpwZ19yZXNpemUuanBn.webp)](https://www.retaildive.com/news/glp1-users-apparel-retailers-rethink-everything-returns-davids-bridal/831835/)![Image attribution tooltip](https://www.retaildive.com/static/images/info-icon.png?051915011226)
 
-Courtesy of Target
+Getty Images
 
-![Image attribution tooltip](https://www.retaildive.com/static/images/info-icon.png?051915301026)
-
-
-
-### [Target’s turnaround has seen early success. Now come the holidays.](https://www.retaildive.com/news/target-retail-holiday-season-performance/831858/)
+![Image attribution tooltip](https://www.retaildive.com/static/images/info-icon.png?051915011226)
 
 
 
-The mass retailer’s performance in recent quarters pleased analysts. But can it deliver the gift of consistency and value to consumers in Q4?
+### [How GLP-1 users are forcing retailers to rethink everything](https://www.retaildive.com/news/glp1-users-apparel-retailers-rethink-everything-returns-davids-bridal/831835/)
 
 
 
-
-
-
-
-By Dani James •
+Wide adoption of the medication has changed consumer behavior — from how shoppers think about sizing, to how they shop online. Can retail keep up?
 
 
 
@@ -332,25 +321,7 @@ By Dani James •
 
 
 
-Oct. 6, 2026
-
-- [![An illustration of a person hanging onto a coin in rough seas.](https://imgproxy.divecdn.com/plibbgyrAxx0V2tx2DsfgHAuxpZU3TDB7jy78vBrvM8/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9iYW5rcnVwdGN5dHJhY2tlcl9WMl9yZXRhaWxkaXZlLnBuZw==.webp)](https://www.retaildive.com/news/running-list-major-retail-bankruptcies/624502/)![Image attribution tooltip](https://www.retaildive.com/static/images/info-icon.png?051915301026)
-
-Adeline Kon/Retail Dive
-
-![Image attribution tooltip](https://www.retaildive.com/static/images/info-icon.png?051915301026)
-
-
-
-Tracker
-
-
-
-### [The running list of major retail bankruptcies](https://www.retaildive.com/news/running-list-major-retail-bankruptcies/624502/)
-
-
-
-In recent months, QVC exited bankruptcy and Sleep Number went through with its Chapter 11 plan to merge with Canadian company Sleep Country.
+By Kaarin Moore •
 
 
 
@@ -358,7 +329,30 @@ In recent months, QVC exited bankruptcy and Sleep Number went through with its C
 
 
 
-By Retail Dive Staff •
+Oct. 5, 2026
+
+- [![Shoppers pause at an acquarium tank inside a Scheels store in Colorado Springs, Colorado.](https://imgproxy.divecdn.com/GhseBxJhrOxwbF2MYkeLjN6plmkKltwTTOZRXLlRZQ4/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9JTUdfOTY2M19JeEgzS3N5LmpwZw==.webp)](https://www.retaildive.com/news/scheels-store-experience-retail-best-kept-secret/831211/)![Image attribution tooltip](https://www.retaildive.com/static/images/info-icon.png?051915011226)
+
+Cara Salpini/Retail Dive
+
+![Image attribution tooltip](https://www.retaildive.com/static/images/info-icon.png?051915011226)
+
+
+
+
+
+Column
+
+
+
+
+
+
+### [Reporter’s notebook: Inside Scheels’ sporting goods wonderland](https://www.retaildive.com/news/scheels-store-experience-retail-best-kept-secret/831211/)
+
+
+
+Come for the sporting goods, stay for the animatronic Abe Lincoln. And whatever you do, don’t expect your average retail experience.
 
 
 
@@ -366,42 +360,27 @@ By Retail Dive Staff •
 
 
 
+By Cara Salpini •
 
 
 
 
-Updated Sept. 29, 2026
 
+
+
+Oct. 13, 2026
 
 
 Latest in Financial News
 
 
-- [![A person moves a cart of packages on a street.](https://imgproxy.divecdn.com/eN-eEr-sQvW5ankFD6A-vyv8KO1wH1r86ShAbt7BjPc/g:ce/rs:fill:600:338:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDMzMTAwNjA1LmpwZw==.webp)](https://www.retaildive.com/news/amazon-ceo-retail-business-important-q3-earnings/873316/)
+- [![Summersalt launches inclusive swimwear campaign.](https://imgproxy.divecdn.com/erzy-b9jXMPPhxdlyKn9YRiSmUKMuwiiq7xGNvocAbs/g:nowe:7:68/c:1195:675/rs:fill:600:338:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9iZWFjaF9iYWJlc19wcmVzc19hc3NldC5qcGVn.webp)](https://www.retaildive.com/news/dtc-swimwear-brand-summersalt-shuts-down/875998/)
 
 
 
 
 
-[Amazon CEO says retail business is being slept on](https://www.retaildive.com/news/amazon-ceo-retail-business-important-q3-earnings/873316/)
-
-
-
-
-
-
-
-By Dani James
-
-
-
-- [![A Roots storefront inside a mall, with cork and wood detailing.](https://imgproxy.divecdn.com/uN1oIZCCiap7RCE8-rPLXiWs24_l-fn1k-eqPWWBUug/g:ce/rs:fill:600:338:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Zb3JrZGFsZV9Sb290c19wZ2h4c21BLmpwZw==.webp)](https://www.retaildive.com/news/roots-ceo-exits-ftc-retailers-prices-brooks-earnings/873246/)
-
-
-
-
-
-[The Weekly Closeout: Roots CEO exits, the FTC zeroes in on price](https://www.retaildive.com/news/roots-ceo-exits-ftc-retailers-prices-brooks-earnings/873246/)
+[Swimwear brand Summersalt shuts down](https://www.retaildive.com/news/dtc-swimwear-brand-summersalt-shuts-down/875998/)
 
 
 
@@ -409,17 +388,35 @@ By Dani James
 
 
 
-By Retail Dive Staff
+By Caroline Jansen
 
 
 
-- [![A person with long blond hair smiles, sitting sideways in a director-style chair. Water and far-off trees are in the background.](https://imgproxy.divecdn.com/DRU76XcqL5jhiFq1oer54ZtnA9Vy_TO6gK_VqQVyVcE/g:nowe:0:22/c:600:338/rs:fill:600:338:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9IRVlEVURFX1N5ZG5leV9Td2VlbmV5X1Nwb2tlc3BlcnNvbi5qcGc=.webp)](https://www.retaildive.com/news/heydude-north-america-wholesale-crocs-q3/873169/)
+- [![Two snowboarders climb uphill wearing O'Neill](https://imgproxy.divecdn.com/o_SXfPW4yzasggTAynhcxPgmEGSQvtCDQba8HMPcz_c/g:ce/rs:fill:600:338:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9PLU5laWxsLmpwZw==.webp)](https://www.retaildive.com/news/authentic-brands-group-acquires-oneill-ip/875957/)
 
 
 
 
 
-[Heydude wants to sell more in North America, but is unlikely to open new stores](https://www.retaildive.com/news/heydude-north-america-wholesale-crocs-q3/873169/)
+[Authentic Brands Group acquires O’Neill IP](https://www.retaildive.com/news/authentic-brands-group-acquires-oneill-ip/875957/)
+
+
+
+
+
+
+
+By Tatiana Walk-Morris
+
+
+
+- [![A store sign that reads "Anthropologie."](https://imgproxy.divecdn.com/ctX2vZ6cEpUeiUne9HQ1uRkOauaNTMfSz-D5keWqtFQ/g:nowe:20:6/c:1979:1118/rs:fill:600:338:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yMV9hcHJpbF9zdG9yZXNfcG9ydGxhbmQtOV9rN09DQWZELmpwZw==.webp)](https://www.retaildive.com/news/anthroplogie-scrambles-fashion-urban-outfitters-q3-earnings/875757/)
+
+
+
+
+
+[Anthropologie scrambles to meet a new fashion moment](https://www.retaildive.com/news/anthroplogie-scrambles-fashion-urban-outfitters-q3-earnings/875757/)
 
 
 
@@ -431,13 +428,13 @@ By Daphne Howland
 
 
 
-- [![Visa Mastercard interchange fee litigation merchants Brooklyn federal court Walmart](https://imgproxy.divecdn.com/hxaHPRiXrMU73AYY9Fbcz_ro_-pRxVNDIqJ3S6L1LUs/g:ce/rs:fill:600:338:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMjA1MjE3MDcxLmpwZw==.webp)](https://www.retaildive.com/news/ftc-orders-target-walmart-personalized-pricing-inquiry/873173/)
+- [![Front view of a Best Buy store in Milpitas, California, on Feb. 20, 2024.](https://imgproxy.divecdn.com/HIVnmB3lowLAitkOKsernEm38OwsIcspvtg67_Jvq54/g:ce/rs:fill:600:338:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTcyNzc2MTI1LmpwZw==.webp)](https://www.retaildive.com/news/best-buy-gaming-computer-hardware-sales-q3/875843/)
 
 
 
 
 
-[FTC orders Target, Walmart to provide details in personalized pricing inquiry](https://www.retaildive.com/news/ftc-orders-target-walmart-personalized-pricing-inquiry/873173/)
+[Best Buy beats Q3 expectations as gaming boosts computer hardware sales](https://www.retaildive.com/news/best-buy-gaming-computer-hardware-sales-q3/875843/)
 
 
 
@@ -445,7 +442,7 @@ By Daphne Howland
 
 
 
-By Dani James
+By Lara Ewen
 
 
 
@@ -454,7 +451,7 @@ By Dani James
 
 * * *
 
-[![Informa TechTarget](https://www.retaildive.com/static/img/ITechTarget-Logo.png?051915301026)](https://www.informatechtarget.com/)
+[![Informa TechTarget](https://www.retaildive.com/static/img/ITechTarget-Logo.png?051915011226)](https://www.informatechtarget.com/)
 
 
 This website is owned and operated by
@@ -470,9 +467,3 @@ a global network that informs, influences and connects the world’s technology 
 \| [Terms of use](https://www.informatechtarget.com/terms-of-use/)
 \| [Take down policy](https://www.industrydive.com/takedown-policy/)
 \| [Cookie Preferences / Do Not Sell](https://www.retaildive.com/news/old-navy-gap-lead-comeback-athleta-sales-down-q4/741856/#)
-
-reCAPTCHA
-
-Recaptcha requires verification.
-
-protected by **reCAPTCHA**
